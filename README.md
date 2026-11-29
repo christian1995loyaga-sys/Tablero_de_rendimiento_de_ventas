@@ -2,4 +2,4 @@
 
 Vista previa del dashboard desarrollado en Excel:
 
-![Dashboard de Rendimiento de Ventas](dashboard_ventas.png)
+![Dashboard de Rendimiento de Ventas](Dashboard_Excel.jpeg)
